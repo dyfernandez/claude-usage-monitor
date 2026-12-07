@@ -1,0 +1,6 @@
+{
+  "name": "usage-monitor",
+  "version": "0.1.0",
+  "description": "Duas barras acima do prompt com o uso da sessão e da semana, e quando cada uma renova.",
+  "types": "./types/index.d.ts"
+}
